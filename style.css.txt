@@ -1,0 +1,99 @@
+/* Base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #f8fafc, #eef2ff);
+  color: #111827;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  color: #6b7280;
+}
+
+.hero img {
+  width: 260px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Sections */
+section {
+  padding: 70px 60px;
+  text-align: center;
+}
+
+/* About */
+section p {
+  max-width: 700px;
+  margin: auto;
+  color: #4b5563;
+}
+
+/* Case Studies */
+.case-card {
+  background: white;
+  padding: 25px;
+  margin: 25px auto;
+  width: 70%;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.case-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Highlight headings */
+.case-card h3 {
+  color: #2563eb;
+}
+
+/* Results */
+.results {
+  background: linear-gradient(to right, #e0e7ff, #f1f5f9);
+}
+
+.result-box {
+  background: white;
+  padding: 25px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Contact */
+.contact {
+  background: linear-gradient(to right, #2563eb, #3b82f6);
+  color: white;
+}

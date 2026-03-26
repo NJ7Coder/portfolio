@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nishchay Joshi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <h2>Nishchay</h2>
+  <ul>
+    <li>About</li>
+    <li>Work</li>
+    <li>Results</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Growth Marketing Specialist</h1>
+    <p>Driving measurable growth through SEO, performance marketing & data</p>
+    <button>Explore Work</button>
+  </div>
+  <img src="profile.jpg" class="hero-img">
+</section>
+
+<!-- About -->
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    5+ years of experience in growth marketing, performance campaigns, and brand strategy.
+    I help businesses scale using data-driven marketing.
+  </p>
+</section>
+
+<section class="case-studies">
+  <h2>Case Studies</h2>
+
+  <!-- SaaS -->
+  <div class="case-card">
+    <h3>SaaS • B2B Tech Platform</h3>
+    <h4>Lead Generation & Funnel Optimization</h4>
+
+    <p><strong>The Challenge</strong><br>
+    Improve lead quality and conversion rates for a SaaS product with declining inbound performance.</p>
+
+    <p><strong>The Strategy</strong><br>
+    SEO-driven landing pages<br>
+    Funnel optimization with A/B testing<br>
+    Content + LinkedIn distribution<br>
+    Retargeting campaigns</p>
+
+    <p><strong>The Result</strong><br>
+    Increased qualified leads by <strong>28%</strong> and improved landing page conversion rates by <strong>15%</strong> within 3 months.</p>
+  </div>
+
+  <!-- Fintech -->
+  <div class="case-card">
+    <h3>Fintech • Financial Services Platform</h3>
+    <h4>Performance Marketing Optimization</h4>
+
+    <p><strong>The Challenge</strong><br>
+    High cost-per-acquisition and inefficient ad spend across paid channels.</p>
+
+    <p><strong>The Strategy</strong><br>
+    Campaign restructuring (Google & Meta)<br>
+    Audience segmentation & targeting<br>
+    Creative testing<br>
+    Conversion tracking improvements</p>
+
+    <p><strong>The Result</strong><br>
+    Reduced CPA by <strong>18%</strong> while maintaining consistent lead volume and improving ROI.</p>
+  </div>
+
+  <!-- D2C -->
+  <div class="case-card">
+    <h3>D2C • Consumer Brand</h3>
+    <h4>Organic Growth & Engagement Strategy</h4>
+
+    <p><strong>The Challenge</strong><br>
+    Low engagement and inconsistent brand visibility across social platforms.</p>
+
+    <p><strong>The Strategy</strong><br>
+    Content calendar & storytelling approach<br>
+    Platform-specific creatives<br>
+    Influencer collaborations<br>
+    Community engagement tactics</p>
+
+    <p><strong>The Result</strong><br>
+    Increased engagement rates by <strong>40%</strong> and improved brand visibility across social channels within 8 weeks.</p>
+  </div>
+
+  <!-- B2B -->
+  <div class="case-card">
+    <h3>B2B • IT Services Company</h3>
+    <h4>SEO & Content-Led Growth</h4>
+
+    <p><strong>The Challenge</strong><br>
+    Limited organic traffic and low visibility in competitive search rankings.</p>
+
+    <p><strong>The Strategy</strong><br>
+    Keyword research & SEO optimization<br>
+    Technical SEO improvements<br>
+    Blog & content strategy<br>
+    Internal linking structure</p>
+
+    <p><strong>The Result</strong><br>
+    Increased organic traffic by <strong>32%</strong> and improved SERP rankings for key keywords within 4 months.</p>
+  </div>
+
+</section>
+
+<!-- Contact -->
+<section class="contact">
+  <h2>Let’s Work Together</h2>
+  <p>nischay.lavi@gmail.com</p>
+</section>
+
+</body>
+</html>
